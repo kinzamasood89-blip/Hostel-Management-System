@@ -1,0 +1,36 @@
+[2026-11-26 07:32:15] EVENT=RoomAllocated USER_ID=5 TO=student1@uoc.edu.pk | Room A-101 has been allocated to Kinza Masood.
+[2026-11-26 07:32:15] EVENT=RoomAllocated USER_ID=6 TO=student2@uoc.edu.pk | Room A-102 has been allocated to Ayesha Touqeer.
+[2026-11-26 07:32:15] EVENT=RoomAllocated USER_ID=7 TO=student3@uoc.edu.pk | Room B-201 has been allocated to Asma Shahid.
+[2026-11-26 07:32:15] EVENT=RoomAllocated USER_ID=0 TO=n/a | Room B-201 has been allocated to Arooba Khalid.
+[2026-11-26 07:32:15] EVENT=PaymentRecorded USER_ID=5 TO=student1@uoc.edu.pk | Payment of PKR 25,000.00 received for "Fall 2026 Hostel Fee" (Receipt: RCP-20261126-CD3DE3, Status: Paid).
+[2026-11-26 07:32:15] EVENT=PaymentRecorded USER_ID=6 TO=student2@uoc.edu.pk | Payment of PKR 10,000.00 received for "Fall 2026 Hostel Fee" (Receipt: RCP-20261126-AD7B06, Status: Partial).
+[2026-11-26 07:32:15] EVENT=ComplaintStatusChanged USER_ID=5 TO=student1@uoc.edu.pk | Complaint #1 ("Ceiling fan noise") status updated to Resolved.
+[2026-11-26 07:32:15] EVENT=ComplaintStatusChanged USER_ID=6 TO=student2@uoc.edu.pk | Complaint #2 ("Slow Wi-Fi in Block A") status updated to In Progress.
+[2026-11-26 07:47:14] EVENT=RoomAllocated USER_ID=10 TO=smokestu_1795675634@uoc.edu.pk | Room SMK-FULL-1795675634 has been allocated to Smoke Test Student.
+[2026-11-26 07:47:14] EVENT=PaymentRecorded USER_ID=10 TO=smokestu_1795675634@uoc.edu.pk | Payment of PKR 400.00 received for "Smoke Test Fee" (Receipt: RCP-20261126-2F15E4, Status: Partial).
+[2026-11-26 07:47:14] EVENT=PaymentRecorded USER_ID=10 TO=smokestu_1795675634@uoc.edu.pk | Payment of PKR 600.00 received for "Smoke Test Fee" (Receipt: RCP-20261126-E3A536, Status: Paid).
+[2026-11-26 07:47:14] EVENT=ComplaintStatusChanged USER_ID=10 TO=smokestu_1795675634@uoc.edu.pk | Complaint #5 ("Smoke Wi-Fi test") status updated to Resolved.
+[2026-11-28 14:56:20] EVENT=RoomAllocated USER_ID=11 TO=smokestu_1795874180@uoc.edu.pk | Room SMK-FULL-1795874180 has been allocated to Smoke Test Student.
+[2026-11-28 14:56:20] EVENT=PaymentRecorded USER_ID=11 TO=smokestu_1795874180@uoc.edu.pk | Payment of PKR 400.00 received for "Smoke Test Fee" (Receipt: RCP-20261128-E4F0CF, Status: Partial).
+[2026-11-28 14:56:20] EVENT=PaymentRecorded USER_ID=11 TO=smokestu_1795874180@uoc.edu.pk | Payment of PKR 600.00 received for "Smoke Test Fee" (Receipt: RCP-20261128-9EE143, Status: Paid).
+[2026-11-28 14:56:20] EVENT=ComplaintStatusChanged USER_ID=11 TO=smokestu_1795874180@uoc.edu.pk | Complaint #6 ("Smoke Wi-Fi test") status updated to Resolved.
+[2026-11-29 09:57:40] EVENT=RoomAllocated USER_ID=5 TO=student1@uoc.edu.pk | Room A-101 has been allocated to Kinza Masood.
+[2026-11-29 09:57:40] EVENT=RoomAllocated USER_ID=6 TO=student2@uoc.edu.pk | Room A-102 has been allocated to Ayesha Touqeer.
+[2026-11-29 09:57:40] EVENT=RoomAllocated USER_ID=7 TO=student3@uoc.edu.pk | Room B-201 has been allocated to Asma Shahid.
+[2026-11-29 09:57:40] EVENT=RoomAllocated USER_ID=0 TO=n/a | Room B-201 has been allocated to Arooba Khalid.
+[2026-11-29 09:57:40] EVENT=PaymentRecorded USER_ID=5 TO=student1@uoc.edu.pk | Payment of PKR 25,000.00 received for "Fall 2026 Hostel Fee" (Receipt: RCP-20261129-171C05, Status: Paid).
+[2026-11-29 09:57:40] EVENT=PaymentRecorded USER_ID=6 TO=student2@uoc.edu.pk | Payment of PKR 10,000.00 received for "Fall 2026 Hostel Fee" (Receipt: RCP-20261129-A78E35, Status: Partial).
+[2026-11-29 09:57:40] EVENT=ComplaintStatusChanged USER_ID=5 TO=student1@uoc.edu.pk | Complaint #1 ("Ceiling fan noise") status updated to Resolved.
+[2026-11-29 09:57:40] EVENT=ComplaintStatusChanged USER_ID=6 TO=student2@uoc.edu.pk | Complaint #2 ("Slow Wi-Fi in Block A") status updated to In Progress.
+[2026-12-12 08:44:37] EVENT=RoomAllocated USER_ID=9 TO=student5@uoc.edu.pk | Room 6 has been allocated to Tayyiba Ali.
+[2026-12-16 16:31:28] EVENT=ComplaintStatusChanged USER_ID=8 TO=student4@uoc.edu.pk | Complaint #4 ("Laundry token machine") status updated to Pending.
+[2026-12-16 16:31:54] EVENT=ComplaintStatusChanged USER_ID=8 TO=student4@uoc.edu.pk | Complaint #4 ("Laundry token machine") status updated to Resolved.
+[2026-12-17 06:54:12] EVENT=RoomAllocated USER_ID=9 TO=student5@uoc.edu.pk | Room 6 has been allocated to Tayyiba Ali.
+[2026-12-17 06:57:10] EVENT=RoomAllocated USER_ID=9 TO=student5@uoc.edu.pk | Room 6 has been allocated to Tayyiba Ali.
+[2026-12-17 06:57:34] EVENT=RoomAllocated USER_ID=10 TO=student@gmail.com | Room A-102 has been allocated to Areeba.
+[2026-12-17 07:18:52] EVENT=PaymentRecorded USER_ID=10 TO=student@gmail.com | Payment of PKR 18,000.00 received for "Semester Hostel Fee" (Receipt: RCP-20261217-3427A4, Status: Paid).
+[2026-12-17 07:19:25] EVENT=PaymentRecorded USER_ID=8 TO=student4@uoc.edu.pk | Payment of PKR 15,000.00 received for "Fall 2026 Hostel Fee" (Receipt: RCP-20261217-4BC25B, Status: Paid).
+[2026-12-17 07:20:27] EVENT=PaymentRecorded USER_ID=7 TO=student3@uoc.edu.pk | Payment of PKR 14,000.00 received for "Fall 2026 Hostel Fee" (Receipt: RCP-20261217-6499DE, Status: Paid).
+[2026-12-17 08:59:11] EVENT=ComplaintStatusChanged USER_ID=9 TO=student5@uoc.edu.pk | Complaint #6 ("abcd") status updated to Resolved.
+[2026-12-17 09:01:03] EVENT=ComplaintStatusChanged USER_ID=6 TO=student2@uoc.edu.pk | Complaint #7 ("dgh") status updated to In Progress.
+[2026-12-17 10:33:27] EVENT=ComplaintStatusChanged USER_ID=6 TO=student2@uoc.edu.pk | Complaint #8 ("khyf") status updated to In Progress.
