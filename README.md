@@ -74,3 +74,14 @@ From the `hostel/` directory:
 php tests/smoke_test.php
 ```
 All 8 tests should output `[PASS]`.
+
+
+---
+
+## Team Members & GitHub Links
+1. Kinza Masood (Leader):https://github.com/kinzamasood89-blip/Hostel-Management-System
+2. Asma Shahid:https://github.com/asmashahid1907/Hostel-Management-System
+3. Tayyiba Ali:https://github.com/tayyibaali/hostel-management-system
+4. Ayesha Touqeer:https://github.com/ayeshatouqeer27-web/Hostel-Management-System
+5. Noorulain:https://github.com/rajpootnoorulain778-commits/Hostel-Management-System
+6. Arooba:https://github.com/aroobakk28-cmd/Hostel-Management-System
